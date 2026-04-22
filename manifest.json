@@ -1,0 +1,16 @@
+{
+  "name": "PENGU Daily",
+  "short_name": "PENGU",
+  "description": "AI 觀點驅動的加密新聞快報",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#2563EB",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
